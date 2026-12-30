@@ -1,0 +1,16 @@
+{
+  "name": "recorte-b-perguntas-adaptativas",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "gerar": "node src/generateData.js",
+    "conferir": "node --no-warnings src/check.js",
+    "start": "node --no-warnings src/main.js",
+    "banco": "node --no-warnings src/mainDb.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "4.22.0",
+    "pg": "^8.11.5"
+  }
+}

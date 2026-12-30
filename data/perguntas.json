@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "P001",
+    "texto": "Eu recomendaria esta empresa para um amigo",
+    "dimensao": "Engajamento",
+    "formato": "escala",
+    "tempoEstimado": 15,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P002",
+    "texto": "Sinto orgulho de trabalhar aqui",
+    "dimensao": "Engajamento",
+    "formato": "escala",
+    "tempoEstimado": 13,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P003",
+    "texto": "Meu trabalho tem um proposito claro",
+    "dimensao": "Engajamento",
+    "formato": "escala",
+    "tempoEstimado": 18,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P004",
+    "texto": "Eu recomendaria esta empresa para um amigo",
+    "dimensao": "Engajamento",
+    "formato": "multipla",
+    "tempoEstimado": 28,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P005",
+    "texto": "Sinto orgulho de trabalhar aqui",
+    "dimensao": "Engajamento",
+    "formato": "multipla",
+    "tempoEstimado": 18,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P006",
+    "texto": "Meu trabalho tem um proposito claro",
+    "dimensao": "Engajamento",
+    "formato": "multipla",
+    "tempoEstimado": 26,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P007",
+    "texto": "Eu recomendaria esta empresa para um amigo",
+    "dimensao": "Engajamento",
+    "formato": "aberta",
+    "tempoEstimado": 65,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P008",
+    "texto": "Sinto orgulho de trabalhar aqui",
+    "dimensao": "Engajamento",
+    "formato": "aberta",
+    "tempoEstimado": 92,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P009",
+    "texto": "Meu trabalho tem um proposito claro",
+    "dimensao": "Engajamento",
+    "formato": "aberta",
+    "tempoEstimado": 110,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P010",
+    "texto": "Meu lider direto me da apoio quando preciso",
+    "dimensao": "Lideranca",
+    "formato": "escala",
+    "tempoEstimado": 14,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P011",
+    "texto": "Recebo retorno claro sobre o meu trabalho",
+    "dimensao": "Lideranca",
+    "formato": "escala",
+    "tempoEstimado": 11,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P012",
+    "texto": "As decisoes da lideranca sao transparentes",
+    "dimensao": "Lideranca",
+    "formato": "escala",
+    "tempoEstimado": 19,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager"
+    ],
+    "niveis": [
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P013",
+    "texto": "Meu lider direto me da apoio quando preciso",
+    "dimensao": "Lideranca",
+    "formato": "multipla",
+    "tempoEstimado": 30,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P014",
+    "texto": "Recebo retorno claro sobre o meu trabalho",
+    "dimensao": "Lideranca",
+    "formato": "multipla",
+    "tempoEstimado": 21,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P015",
+    "texto": "As decisoes da lideranca sao transparentes",
+    "dimensao": "Lideranca",
+    "formato": "multipla",
+    "tempoEstimado": 19,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager"
+    ],
+    "niveis": [
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P016",
+    "texto": "Meu lider direto me da apoio quando preciso",
+    "dimensao": "Lideranca",
+    "formato": "aberta",
+    "tempoEstimado": 83,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P017",
+    "texto": "Recebo retorno claro sobre o meu trabalho",
+    "dimensao": "Lideranca",
+    "formato": "aberta",
+    "tempoEstimado": 96,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P018",
+    "texto": "As decisoes da lideranca sao transparentes",
+    "dimensao": "Lideranca",
+    "formato": "aberta",
+    "tempoEstimado": 91,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager"
+    ],
+    "niveis": [
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P019",
+    "texto": "Consigo ser eu mesmo no ambiente de trabalho",
+    "dimensao": "Clima",
+    "formato": "escala",
+    "tempoEstimado": 8,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P020",
+    "texto": "Meu time colabora entre si",
+    "dimensao": "Clima",
+    "formato": "escala",
+    "tempoEstimado": 14,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P021",
+    "texto": "O ambiente respeita o meu ritmo",
+    "dimensao": "Clima",
+    "formato": "escala",
+    "tempoEstimado": 18,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P022",
+    "texto": "Consigo ser eu mesmo no ambiente de trabalho",
+    "dimensao": "Clima",
+    "formato": "multipla",
+    "tempoEstimado": 16,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P023",
+    "texto": "Meu time colabora entre si",
+    "dimensao": "Clima",
+    "formato": "multipla",
+    "tempoEstimado": 27,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P024",
+    "texto": "O ambiente respeita o meu ritmo",
+    "dimensao": "Clima",
+    "formato": "multipla",
+    "tempoEstimado": 16,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P025",
+    "texto": "Consigo ser eu mesmo no ambiente de trabalho",
+    "dimensao": "Clima",
+    "formato": "aberta",
+    "tempoEstimado": 65,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P026",
+    "texto": "Meu time colabora entre si",
+    "dimensao": "Clima",
+    "formato": "aberta",
+    "tempoEstimado": 50,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P027",
+    "texto": "O ambiente respeita o meu ritmo",
+    "dimensao": "Clima",
+    "formato": "aberta",
+    "tempoEstimado": 59,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P028",
+    "texto": "Tenho as ferramentas que preciso para trabalhar",
+    "dimensao": "Ferramentas",
+    "formato": "escala",
+    "tempoEstimado": 17,
+    "publico": [
+      "desenvolvedor",
+      "arquiteto",
+      "tribe_tech_leader",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P029",
+    "texto": "Os sistemas que uso funcionam bem",
+    "dimensao": "Ferramentas",
+    "formato": "escala",
+    "tempoEstimado": 14,
+    "publico": [
+      "desenvolvedor",
+      "arquiteto",
+      "tribe_tech_leader",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P030",
+    "texto": "Meu computador atende ao trabalho que faco",
+    "dimensao": "Ferramentas",
+    "formato": "escala",
+    "tempoEstimado": 8,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P031",
+    "texto": "Tenho as ferramentas que preciso para trabalhar",
+    "dimensao": "Ferramentas",
+    "formato": "multipla",
+    "tempoEstimado": 18,
+    "publico": [
+      "desenvolvedor",
+      "arquiteto",
+      "tribe_tech_leader",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P032",
+    "texto": "Os sistemas que uso funcionam bem",
+    "dimensao": "Ferramentas",
+    "formato": "multipla",
+    "tempoEstimado": 32,
+    "publico": [
+      "desenvolvedor",
+      "arquiteto",
+      "tribe_tech_leader",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P033",
+    "texto": "Meu computador atende ao trabalho que faco",
+    "dimensao": "Ferramentas",
+    "formato": "multipla",
+    "tempoEstimado": 25,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P034",
+    "texto": "Tenho as ferramentas que preciso para trabalhar",
+    "dimensao": "Ferramentas",
+    "formato": "aberta",
+    "tempoEstimado": 106,
+    "publico": [
+      "desenvolvedor",
+      "arquiteto",
+      "tribe_tech_leader",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P035",
+    "texto": "Os sistemas que uso funcionam bem",
+    "dimensao": "Ferramentas",
+    "formato": "aberta",
+    "tempoEstimado": 69,
+    "publico": [
+      "desenvolvedor",
+      "arquiteto",
+      "tribe_tech_leader",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P036",
+    "texto": "Meu computador atende ao trabalho que faco",
+    "dimensao": "Ferramentas",
+    "formato": "aberta",
+    "tempoEstimado": 79,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P037",
+    "texto": "Vejo um caminho de crescimento aqui",
+    "dimensao": "Crescimento",
+    "formato": "escala",
+    "tempoEstimado": 8,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno"
+    ]
+  },
+  {
+    "id": "P038",
+    "texto": "Recebo oportunidades de aprender",
+    "dimensao": "Crescimento",
+    "formato": "escala",
+    "tempoEstimado": 9,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P039",
+    "texto": "Meu plano de carreira esta claro",
+    "dimensao": "Crescimento",
+    "formato": "escala",
+    "tempoEstimado": 15,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno"
+    ]
+  },
+  {
+    "id": "P040",
+    "texto": "Vejo um caminho de crescimento aqui",
+    "dimensao": "Crescimento",
+    "formato": "multipla",
+    "tempoEstimado": 27,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno"
+    ]
+  },
+  {
+    "id": "P041",
+    "texto": "Recebo oportunidades de aprender",
+    "dimensao": "Crescimento",
+    "formato": "multipla",
+    "tempoEstimado": 20,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P042",
+    "texto": "Meu plano de carreira esta claro",
+    "dimensao": "Crescimento",
+    "formato": "multipla",
+    "tempoEstimado": 28,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno"
+    ]
+  },
+  {
+    "id": "P043",
+    "texto": "Vejo um caminho de crescimento aqui",
+    "dimensao": "Crescimento",
+    "formato": "aberta",
+    "tempoEstimado": 61,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno"
+    ]
+  },
+  {
+    "id": "P044",
+    "texto": "Recebo oportunidades de aprender",
+    "dimensao": "Crescimento",
+    "formato": "aberta",
+    "tempoEstimado": 68,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P045",
+    "texto": "Meu plano de carreira esta claro",
+    "dimensao": "Crescimento",
+    "formato": "aberta",
+    "tempoEstimado": 100,
+    "publico": [
+      "agile_coach",
+      "tribe_tech_leader",
+      "cluster",
+      "group_product_manager",
+      "service_manager",
+      "analista_de_dados",
+      "analista_de_produtos",
+      "analista_de_servicos",
+      "desenvolvedor",
+      "arquiteto"
+    ],
+    "niveis": [
+      "junior",
+      "pleno"
+    ]
+  },
+  {
+    "id": "P046",
+    "texto": "As entregas de produto resolvem o problema do cliente",
+    "dimensao": "Produto",
+    "formato": "escala",
+    "tempoEstimado": 18,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P047",
+    "texto": "O roadmap e claro para quem executa",
+    "dimensao": "Produto",
+    "formato": "escala",
+    "tempoEstimado": 14,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P048",
+    "texto": "As metricas de produto sao acompanhadas de perto",
+    "dimensao": "Produto",
+    "formato": "escala",
+    "tempoEstimado": 10,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P049",
+    "texto": "As entregas de produto resolvem o problema do cliente",
+    "dimensao": "Produto",
+    "formato": "multipla",
+    "tempoEstimado": 21,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P050",
+    "texto": "O roadmap e claro para quem executa",
+    "dimensao": "Produto",
+    "formato": "multipla",
+    "tempoEstimado": 21,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P051",
+    "texto": "As metricas de produto sao acompanhadas de perto",
+    "dimensao": "Produto",
+    "formato": "multipla",
+    "tempoEstimado": 16,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P052",
+    "texto": "As entregas de produto resolvem o problema do cliente",
+    "dimensao": "Produto",
+    "formato": "aberta",
+    "tempoEstimado": 94,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P053",
+    "texto": "O roadmap e claro para quem executa",
+    "dimensao": "Produto",
+    "formato": "aberta",
+    "tempoEstimado": 96,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  {
+    "id": "P054",
+    "texto": "As metricas de produto sao acompanhadas de perto",
+    "dimensao": "Produto",
+    "formato": "aberta",
+    "tempoEstimado": 97,
+    "publico": [
+      "group_product_manager",
+      "analista_de_produtos",
+      "tribe_tech_leader",
+      "cluster"
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  }
+]
